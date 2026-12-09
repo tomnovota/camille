@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ec">
+  <meta name="description" content="A little map of our next chapter, Camille.">
+  <meta property="og:title" content="Our next chapter">
+  <meta property="og:description" content="A little map of our next chapter, Camille.">
+  <meta property="og:type" content="website">
+  <title>Camille — Our next chapter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the story</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Our next chapter, home">
+      <span class="wordmark-mark" aria-hidden="true">♡</span>
+      <span>OUR NEXT CHAPTER</span>
+    </a>
+    <a class="header-link" href="#roadmap">Roadmap <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">For Camille Tulagan Tollentino</p>
+        <h1 id="hero-title">A little map<br>of our <em>next chapter.</em></h1>
+        <p class="hero-intro">
+          I want to build a life with you.
+        </p>
+        <a class="button button-dark" href="#roadmap">
+          Explore the timelines <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-disc"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="art-label art-label-cz">CZECHIA</div>
+        <div class="art-label art-label-ph">PHILIPPINES</div>
+        <svg class="route-doodle" viewBox="0 0 430 360" fill="none">
+          <path
+            d="M56 263C97 239 90 170 142 175C183 179 158 254 209 248C258 241 221 117 279 119C326 120 302 194 365 138"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 8" />
+          <circle cx="56" cy="263" r="8" fill="#b85d45" />
+          <circle cx="365" cy="138" r="8" fill="#b85d45" />
+          <path d="M356 133L367 137L361 147" stroke="#b85d45" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <div class="art-stamp">
+          <span>two places</span>
+          <span class="stamp-heart">♥</span>
+          <span>one future</span>
+        </div>
+        <div class="flower flower-one"><span></span></div>
+        <div class="flower flower-two"><span></span></div>
+        <span class="sparkle sparkle-one">✳</span>
+        <span class="sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="roadmap-section section-pad" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="section-kicker">01 <span>TIMELINES</span></div>
+      <div class="roadmap-heading">
+        <div>
+          <h2 id="roadmap-title">One timeline, <em>two paths.</em></h2>
+        </div>
+        <p class="roadmap-subtitle">Select a path to see its milestones.</p>
+      </div>
+
+      <div class="route-tabs" role="group" aria-label="Choose a possible timeline">
+        <button class="route-tab is-active" id="route-early-tab" type="button" aria-pressed="true"
+          aria-controls="route-timeline" data-plan="early">
+          <span class="route-tab-number">A</span>
+          <span><strong>Move sooner</strong><small>Wedding in 2027 · flexible Taiwan exit</small></span>
+          <span class="route-tab-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="route-tab" id="route-full-tab" type="button" aria-pressed="false"
+          aria-controls="route-timeline" data-plan="full">
+          <span class="route-tab-number">B</span>
+          <span><strong>Finish the contract</strong><small>Wedding Jan 2028 · move after finishing
+              contract</small></span>
+          <span class="route-tab-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+
+      <div class="timeline-overview" aria-live="polite">
+        <span class="summary-label" data-for-plan="early">PATH A · FLEXIBLE TIMING</span>
+        <span class="summary-label" data-for-plan="full" hidden>PATH B · FINISH THE CONTRACT</span>
+        <h3 id="timeline-heading">
+          <span data-for-plan="early">Choose your Taiwan end date.</span>
+          <span data-for-plan="full" hidden>Finish your Taiwan contract first.</span>
+        </h3>
+        <p data-for-plan="early">Wedding in 2027; move when the documents, visa, and departure steps are ready.</p>
+        <p data-for-plan="full" hidden>Wedding in January 2028; aim to move when your contract and visa are ready.</p>
+      </div>
+
+      <div class="timeline" id="route-timeline" role="region" aria-labelledby="timeline-heading" data-plan="early">
+        <article class="timeline-item timeline-item--shared timeline-item--start">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">START · BOTH PATHS</span>
+            <h4>Check our marriage documents</h4>
+            <p>Confirm the current checklist with the exact Philippine City or Municipal LCR where we plan to marry.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Request my Czech birth certificate and legal capacity to marry.</li>
+                    <li>Arrange apostilles and translations required by the LCR.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Ask the LCR for its current checklist and document schedule.</li>
+                    <li>Request your PSA birth certificate and CENOMAR when advised.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">12–23 JAN 2027 · PANGASINAN</span>
+            <h4>Visit your family</h4>
+            <p>We’ll fly together from Taiwan and spend time with your family in Pangasinan.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Confirm our travel dates and flights together from Taiwan.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Confirm leave with your employer.</li>
+                    <li>Coordinate the visit dates with your family.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">START ANYTIME</span>
+            <h4>Start learning Czech</h4>
+            <p>You can practice at your own pace, and I’ll help you along the way.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Practice with you and help with everyday phrases.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Start with useful everyday phrases and choose a pace that feels comfortable.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--path-a" data-route="early">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-plan-tag">PATH A</span>
+            <span class="timeline-date">WHEN YOU DECIDE</span>
+            <h4>Choose an end date and confirm the process</h4>
+            <p>Check what ending the contract early means before choosing your last workday.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Review the contract with you and help compare options.</li>
+                    <li>Help confirm the process with the employer, local labor authority, or free 1955 hotline.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Check notice rules, final pay, unused leave, bonuses, airfare, and any fees.</li>
+                    <li>Ask whether a termination agreement or local verification applies to your work category, who files it, and by when.</li>
+                    <li>Once confirmed, give the required notice or sign the agreement; keep a copy.</li>
+                    <li>Get your last workday and Taiwan departure deadline in writing.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--path-a" data-route="early">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-plan-tag">PATH A</span>
+            <span class="timeline-date">BEFORE LAST DAY</span>
+            <h4>Confirm your Taiwan departure steps</h4>
+            <p>Find out when your work authorization and ARC end, and the deadline that applies to you for leaving Taiwan.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Help coordinate your flight to the Philippines after the dates are confirmed.</li>
+                    <li>Keep copies of the written termination and travel arrangements.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Ask your employer which work-permit cancellation steps it handles.</li>
+                    <li>Confirm ARC cancellation or return steps and your last lawful day with Taiwan’s National Immigration Agency.</li>
+                    <li>Confirm whether the employer’s 3-day termination/departure notification applies to your category and who files it.</li>
+                    <li>Get final pay, benefits, airfare, tax, and insurance details in writing; book travel only after confirming your deadline.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--path-b" data-route="full" hidden>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-plan-tag">PATH B</span>
+            <span class="timeline-date">OCT 2027</span>
+            <h4>Request leave for the wedding trip</h4>
+            <p>Request 18–21 days off as a target; confirm the LCR posting and appointment schedule before booking.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Coordinate our travel dates with the LCR schedule.</li>
+                    <li>Wait for your leave approval before booking.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Check your contract dates and request the leave.</li>
+                    <li>Confirm approval before we book.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date" data-for-plan="early">WEDDING · 2027</span>
+            <span class="timeline-date" data-for-plan="full" hidden>WEDDING · EARLY JAN 2028</span>
+            <h4>Wedding trip in the Philippines</h4>
+            <p>The marriage-license notice is posted for 10 consecutive days; confirm the local schedule before booking.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Bring my original documents and attend the LCR appointments with you.</li>
+                    <li>Complete any required counseling together.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Confirm application, counseling, and posting dates with the LCR.</li>
+                    <li>Apply for the marriage license.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date" data-for-plan="early">AFTER WEDDING</span>
+            <span class="timeline-date" data-for-plan="full" hidden>AFTER WEDDING · TIMING VARIES</span>
+            <h4>Get the Philippine marriage record</h4>
+            <p>PSA endorsement and certificate timing can take weeks to months; confirm the current estimate before setting a move date.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Check Czech registration documents and translation requirements.</li>
+                    <li>Allow time for the official certificate to be issued.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Ask the LCR and PSA about current endorsement and certificate timing.</li>
+                    <li>Request the PSA marriage certificate and DFA apostille.</li>
+                    <li>Arrange the certified Czech translation needed for registration.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date" data-for-plan="early">WHEN THE RECORD IS READY</span>
+            <span class="timeline-date" data-for-plan="full" hidden>AFTER PSA RECORD</span>
+            <h4>Confirm our Czech route</h4>
+            <p>If I have permanent residence in Czechia, you may qualify as my family member; confirm the entry visa and residence steps with Czech authorities.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Confirm where to file the marriage registration and which documents it needs.</li>
+                    <li>Confirm my Czech residence status and which family-member route applies.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Confirm which Czech post accepts your application based on your legal residence.</li>
+                    <li>Ask whether the apostilled, Czech-translated PSA certificate is accepted before Czech registration is complete.</li>
+                    <li>A short-stay family-member visa may be the entry step; it is not residence permission for a stay over 90 days.</li>
+                    <li>If eligible, apply for temporary residence as a family member within 3 months of arrival in Czechia.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--path-a" data-route="early">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-plan-tag">PATH A</span>
+            <span class="timeline-date">BEFORE PH DEPARTURE</span>
+            <h4>Complete CFO departure requirements</h4>
+            <p>If you leave the Philippines for Czechia as my spouse, complete CFO counseling and get the Digital Certificate before departure.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Check which documents CFO requires from me as your Czech spouse.</li>
+                    <li>Prepare and send the required supporting documents.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Book and complete the Guidance and Counseling Program.</li>
+                    <li>Obtain your CFO Digital Certificate before departing the Philippines.</li>
+                    <li>Confirm your visa and travel documents before booking.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--path-b" data-route="full" hidden>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-plan-tag">PATH B</span>
+            <span class="timeline-date">MAR – APR 2028</span>
+            <h4>Finish the Taiwan contract</h4>
+            <p>Complete the contract and confirm your final pay and departure arrangements.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Plan our travel and first expenses in Czechia.</li>
+                    <li>Confirm your entry and residence steps with Czech authorities.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Confirm final salary, leave, airfare, and any completion bonus.</li>
+                    <li>Ask your employer which work-permit cancellation steps it handles.</li>
+                    <li>Confirm ARC steps and your Taiwan departure deadline with the National Immigration Agency.</li>
+                    <li>Confirm whether the employer’s 3-day termination/departure notification applies to your category and who files it.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item--shared timeline-item--end">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-content">
+            <span class="timeline-date" data-for-plan="early">END · WHEN THE VISA IS READY</span>
+            <span class="timeline-date" data-for-plan="full" hidden>END · TARGET APR 2028</span>
+            <h4>Move to Czechia</h4>
+            <p>Set the travel date once your visa and departure requirements are confirmed.</p>
+            <details>
+              <summary>Our checklist</summary>
+              <div class="task-columns">
+                <section>
+                  <h5>Me</h5>
+                  <ul>
+                    <li>Prepare our home and accommodation documents.</li>
+                    <li>Confirm the next residence steps in Czechia.</li>
+                  </ul>
+                </section>
+                <section>
+                  <h5>You</h5>
+                  <ul>
+                    <li>Carry your passport, visa, marriage record, and required originals.</li>
+                    <li>Check health coverage and the post-arrival residence steps.</li>
+                  </ul>
+                </section>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="arrival-section section-pad" aria-labelledby="arrival-title">
+      <div class="section-kicker">02 <span>SETTLING IN</span></div>
+      <div class="arrival-heading">
+        <h2 id="arrival-title">Our home <em>in Czechia.</em></h2>
+        <p class="arrival-intro">We’ll confirm the current requirements before we travel.</p>
+      </div>
+      <div class="arrival-grid">
+        <article class="arrival-card arrival-card-featured">
+          <span class="arrival-number">01</span>
+          <h3>Confirm the right residence route</h3>
+          <p>Confirm which residence route applies and when to apply.</p>
+          <a href="https://ipc.gov.cz/en/" target="_blank" rel="noreferrer">Czech Information Portal for Foreigners
+            <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="arrival-card">
+          <span class="arrival-number">02</span>
+          <h3>Check health coverage</h3>
+          <p>Check required insurance and when public coverage begins.</p>
+        </article>
+        <article class="arrival-card">
+          <span class="arrival-number">03</span>
+          <h3>Understand work rights</h3>
+          <p>Confirm when you can work under your residence status.</p>
+        </article>
+        <article class="arrival-card">
+          <span class="arrival-number">04</span>
+          <h3>Make room for settling in</h3>
+          <p>Language, healthcare, transport, and finding community.</p>
+        </article>
+      </div>
+      <div class="important-note">
+        <span class="note-icon" aria-hidden="true">i</span>
+        <p><strong>To verify:</strong> Residence route, application deadline, fees, work rights, insurance, and
+          eligibility depend on our circumstances. The Czech authorities should confirm the current rules.</p>
+      </div>
+    </section>
+
+    <section class="sources-section section-pad" aria-labelledby="sources-title">
+      <div class="sources-heading">
+        <div>
+          <div class="section-kicker">03 <span>OFFICIAL SOURCES</span></div>
+          <h2 id="sources-title">Check the <em>details.</em></h2>
+        </div>
+        <p>Confirm details with the relevant office before applying or booking.</p>
+      </div>
+      <div class="source-links">
+        <a href="https://mzv.gov.cz/manila/en/visa_and_consular_services/consular_information/marriage_in_the_philippines$1325.html"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">PHILIPPINES · CZECH EMBASSY</span>
+          <strong>Marriage between a Czech and Philippine citizen</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://ezworktaiwan.wda.gov.tw/News_Content.aspx?n=77054B15FD1F5128&amp;sms=2E02279676D3E77B&amp;s=6370E3EBDF7D74FB"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">TAIWAN · WORKFORCE DEVELOPMENT AGENCY</span>
+          <strong>Employer notice after termination or departure</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://mzv.gov.cz/manila/cz/viza_a_konzularni_informace/informace_pro_obcany_cr/c_matricni_agenda.html"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">CZECH EMBASSY IN MANILA · CZECH</span>
+          <strong>Marriage registration and civil records</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://mzv.gov.cz/taipei/en/visas_and_consular_information/"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">TAIWAN · CZECH ECONOMIC AND CULTURAL OFFICE</span>
+          <strong>Visa and consular services</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://mzv.gov.cz/manila/en/visa_and_consular_services/visa_information/appointments/schengen_visas$1325.html?force_format=mobile"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">PHILIPPINES · CZECH EMBASSY</span>
+          <strong>Schengen applications for EU family members</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://lawphil.net/executive/execord/eo1987/eo_209_1987.html"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">PHILIPPINES · FAMILY CODE</span>
+          <strong>Marriage-license posting and validity</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://ipc.gov.cz/en/visa-and-residence-permit-types/eu-nationals/temporary-residence-permit-of-an-eu-citizens-family-member/"
+          target="_blank" rel="noreferrer">
+          <span class="source-region">CZECHIA · FOREIGNERS PORTAL</span>
+          <strong>Temporary residence for an EU citizen’s family member</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://cfo.gov.ph/CFO-FRONTLINE-SERVICES-FOR-GUIDANCE-AND-COUNSELING-PROGRAM-GCP" target="_blank"
+          rel="noreferrer">
+          <span class="source-region">PHILIPPINES · COMMISSION ON FILIPINOS OVERSEAS</span>
+          <strong>Guidance and counseling program information</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://english.mol.gov.tw/21004/21015/21055/21059/21244/" target="_blank" rel="noreferrer">
+          <span class="source-region">TAIWAN · MINISTRY OF LABOR</span>
+          <strong>Labor contract information</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://english.mol.gov.tw/homeinfo/7040/7835/" target="_blank" rel="noreferrer">
+          <span class="source-region">TAIWAN · MINISTRY OF LABOR</span>
+          <strong>Termination verification for covered foreign workers</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.immigration.gov.tw/5475/5478/141465/141808/141970/?ccms_cs=1" target="_blank"
+          rel="noreferrer">
+          <span class="source-region">TAIWAN · NATIONAL IMMIGRATION AGENCY</span>
+          <strong>Residency and ARC application guidance</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://fw.wda.gov.tw/wda-employer/home/lazypg?locale=en" target="_blank" rel="noreferrer">
+          <span class="source-region">TAIWAN · WORKFORCE DEVELOPMENT AGENCY</span>
+          <strong>Free 1955 labor hotline in English</strong>
+          <span class="source-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="source-footnote">The Czech Embassy’s Philippines marriage guide was last updated in 2019; confirm current requirements with the exact LCR. Taiwan termination and departure rules depend on your work category and ARC, so confirm the steps and dates before signing or booking.</p>
+    </section>
+
+    <section class="closing-section" aria-labelledby="closing-title">
+      <div class="closing-flower" aria-hidden="true">✿</div>
+      <h2 id="closing-title">I want to take it <em>with you.</em></h2>
+      <a class="button button-light" href="#roadmap">View timelines <span aria-hidden="true">↑</span></a>
+      <p class="closing-signoff">With love <span aria-hidden="true">♥</span></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>OUR NEXT CHAPTER</span>
+    <a href="#top">Top ↑</a>
+  </footer>
+</body>
+
+</html>
